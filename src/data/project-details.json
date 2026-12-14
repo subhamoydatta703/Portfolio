@@ -1,18 +1,19 @@
 [
   {
     "title": "REXA",
-    "subtitle": "Autonomous CLI Coding Agent",
+    "subtitle": "Autonomous Multi-Model CLI Coding Agent",
     "badge": "npm: rexa-agent",
     "isFeatured": true,
     "installCmd": "npm i -g rexa-agent",
-    "description": "Published npm package (rexa-agent) with 125+ downloads. A single-agent coding harness with a 60-step tool loop, Plan/Act modes, and plan reflection that discards flawed tool calls before they run. Commands execute in a non-root Docker sandbox; a separate guardrail model checks every input and output, secrets are caught by regex and entropy scanning, credentials stay in the OS vault, and consequential actions (git ops, installs, deletes) pause for confirmation.",
+    "description": "REXA v3 (COSMOS) — published npm package (rexa-agent). An autonomous multi-model terminal agent harness supporting Google Gemini, OpenAI, and Anthropic with Plan/Act modes, plan reflection, automated code verification, and cloud memory. Commands execute in a non-root Docker sandbox with dual-layer guardrails, entropy-based secret scanning, OS credential vault storage, and explicit approval for consequential actions.",
     "tech": [
       "TypeScript",
       "Bun",
-      "Docker Compose",
+      "Docker",
       "Gemini API",
-      "Tavily API",
-      "keytar Vault"
+      "OpenAI",
+      "Anthropic",
+      "Tavily API"
     ],
     "links": [
       {
@@ -22,6 +23,82 @@
       {
         "label": "GitHub Repo",
         "href": "https://github.com/subhamoydatta703/REXA"
+      }
+    ]
+  },
+  {
+    "title": "Inference",
+    "subtitle": "Multi-Model AI Inference Platform",
+    "badge": "Full-Stack AI Platform",
+    "isFeatured": true,
+    "description": "A TypeScript AI inference platform that runs three candidate models (GPT-OSS 20B, GPT-OSS 120B, Nemotron 3 Ultra) in parallel, evaluates responses for correctness and completeness, and returns one selected answer in text or JSON via a single HTTP endpoint. Includes secret scanning, safeguard output guardrails, SHA-256 hashed API-key management, Clerk auth, and per-user rate limits.",
+    "tech": [
+      "TypeScript",
+      "Bun",
+      "Express",
+      "Next.js",
+      "PostgreSQL",
+      "Clerk"
+    ],
+    "links": [
+      {
+        "label": "Live Demo",
+        "href": "https://inferenceai.vercel.app"
+      },
+      {
+        "label": "GitHub Repo",
+        "href": "https://github.com/subhamoydatta703/AI-Inference-Platform"
+      }
+    ]
+  },
+  {
+    "title": "GitLens",
+    "subtitle": "AI GitHub Portfolio Reviewer",
+    "badge": "FastAPI + BullMQ",
+    "isFeatured": false,
+    "description": "Reviews a developer's GitHub portfolio and suggests practical improvements for target engineering roles by analyzing READMEs and technical manifests from up to 50 public repositories. Built with a FastAPI backend, React + Clerk frontend, Redis caching and BullMQ background workers, PostgreSQL with pg_cron 3-day TTL cleanup, GitHub REST API, and OpenRouter.",
+    "tech": [
+      "Python",
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "Redis",
+      "BullMQ",
+      "Clerk",
+      "OpenRouter"
+    ],
+    "links": [
+      {
+        "label": "GitHub Repo",
+        "href": "https://github.com/subhamoydatta703/GitLens"
+      }
+    ]
+  },
+  {
+    "title": "Tranche",
+    "subtitle": "AI Milestone Planning & PayPal Payments",
+    "badge": "PayPal AI Hackathon",
+    "isFeatured": false,
+    "description": "Helps freelancers and agencies turn client briefs into AI-generated milestone plans, verify delivery evidence with machine checks and structured Gemini assessment, and authorize/capture PayPal Sandbox payments through policy-controlled workflows, human approval gates, and an audit trail.",
+    "tech": [
+      "Next.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Drizzle",
+      "PayPal APIs",
+      "Gemini API",
+      "Vercel AI SDK",
+      "MCP",
+      "Zod"
+    ],
+    "links": [
+      {
+        "label": "Live Demo",
+        "href": "https://tranche.arpansarkar.tech/"
+      },
+      {
+        "label": "GitHub Repo",
+        "href": "https://github.com/subhamoydatta703/tranche-fork"
       }
     ]
   },
@@ -46,7 +123,7 @@
       },
       {
         "label": "GitHub Repo",
-        "href": "https://github.com/subhamoydatta703/Agent-SDK"
+        "href": "https://github.com/subhamoydatta703/Somoy-Agent-SDK"
       }
     ]
   },
@@ -55,7 +132,7 @@
     "subtitle": "RAG Document Intelligence Platform",
     "badge": "Full-Stack RAG Platform",
     "isFeatured": false,
-    "description": "PDF, URL, YouTube, and text ingestion with pgvector similarity search, Gemini-based input/output guardrails, and step-back query rewriting. An async Redis/BullMQ pipeline handles ingestion, with AWS S3 for storage and Clerk for auth.",
+    "description": "PDF, URL, YouTube, and text ingestion with LangChain chunking, pgvector semantic search, source-grounded citations, Redis rate limiting, and Gemini-based input/output guardrails. An async Redis/BullMQ pipeline handles ingestion, with AWS S3 for storage and Clerk for auth.",
     "tech": [
       "TypeScript",
       "PostgreSQL",

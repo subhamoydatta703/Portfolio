@@ -14,6 +14,8 @@ export const skillCategories: SkillCategory[] = [
       "Host vs Sandbox Git Trust Boundaries",
       "Gemini API",
       "OpenAI API",
+      "Anthropic API",
+      "OpenRouter API",
       "Tavily API",
       "LangChain",
       "Retrieval-Augmented Generation (RAG)",
@@ -32,6 +34,7 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       "Bun & Node.js",
       "Express.js",
+      "FastAPI",
       "Next.js & React",
       "Vite",
       "REST API Design",
@@ -93,7 +96,8 @@ export const skillCategories: SkillCategory[] = [
       "Git",
       "GitHub",
       "Postman",
-      "Prisma ORM"
+      "Prisma ORM",
+      "SQLAlchemy"
     ]
   }
 ];
