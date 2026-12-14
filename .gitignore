@@ -43,3 +43,5 @@ next-env.d.ts
 # local source screenshots and design artifacts
 /projects/
 /design/
+/brag-output/
+/brag-output-2026-10-24-125340/
